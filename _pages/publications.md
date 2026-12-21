@@ -9,6 +9,14 @@ You can also find my articles on <u><a href="https://scholar.google.com/citation
 
 -> * indicates equal contribution, <sup>#</sup> indicates corresponding author
 
+## 2027
+
+- **Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents.**
+  - **Gaole He**\*, Yifan Zhang\*, Tianle Ren, Ying Huang, Brian Y. Lim<sup>#</sup>. To appear CHI 2027.
+
+- **Error XAI: Residual-Based Explanations for Reliable Human–AI Decision Making under Distribution Shifts.**
+  - **Gaole He**, Brian Y. Lim<sup>#</sup>. To appear IUI 2027.
+
 ## 2026
 
 - **From Content Generation to Learning Support: Pedagogy-Guided Generative Video Tutors for STEM Learning.**
