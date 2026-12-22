@@ -16,6 +16,7 @@ You can also find my articles on <u><a href="https://scholar.google.com/citation
 
 - **"Are You in Good Hands?": User Perspectives on the Opportunities and Challenges of Guarantees for AI Legal Advice**
   - Ding Xia\*, Ning Deng\*, **Gaole He**<sup>#</sup>, Xinyue Gui, Fan Gao, Brian Y. Lim, Wei Xue, Yike Guo, Takeo Igarashi. To appear CHI 2027.
+  - [[project]](https://ding-xia.github.io/micro-guarantee)
 
 - **Error XAI: Residual-Based Explanations for Reliable Human–AI Decision Making under Distribution Shifts.**
   - **Gaole He**, Brian Y. Lim<sup>#</sup>. To appear IUI 2027.
