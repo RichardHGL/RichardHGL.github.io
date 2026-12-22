@@ -14,6 +14,9 @@ You can also find my articles on <u><a href="https://scholar.google.com/citation
 - **Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents.**
   - **Gaole He**\*, Yifan Zhang\*, Tianle Ren, Ying Huang, Brian Y. Lim<sup>#</sup>. To appear CHI 2027.
 
+- **"Are You in Good Hands?": User Perspectives on the Opportunities and Challenges of Guarantees for AI Legal Advice**
+  - Ding Xia\*, Ning Deng\*, **Gaole He**<sup>#</sup>, Xinyue Gui, Fan Gao, Brian Y. Lim, Wei Xue, Yike Guo, Takeo Igarashi. To appear CHI 2027.
+
 - **Error XAI: Residual-Based Explanations for Reliable Human–AI Decision Making under Distribution Shifts.**
   - **Gaole He**, Brian Y. Lim<sup>#</sup>. To appear IUI 2027.
 
